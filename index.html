@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Конструктор декора</title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+</head>
+
+
+<body>
+
+<main class="app">
+
+
+  <!--    ВЕРХНЯЯ ПАНЕЛЬ  -->
+
+ <header class="topbar">
+
+  <div class="brand-area">
+
+    <h1>
+      Конструктор декора
+    </h1>
+
+    <nav class="site-tabs" aria-label="Навигация">
+
+      <a
+        href="index.html"
+        class="site-tab active"
+      >
+        Декоратор
+      </a>
+
+      <a
+        href="typology.html"
+        class="site-tab"
+      >
+        Типология
+      </a>
+
+    </nav>
+
+  </div>
+
+  <div class="top-actions">
+
+    <button
+      id="resetBtn"
+      class="secondary"
+    >
+      Сбросить
+    </button>
+
+  </div>
+
+</header>
+
+  <!-- ОСНОВНАЯ ОБЛАСТЬ -->
+
+  <section class="workspace">
+
+
+    <!-- ОСНОВА -->
+
+    <aside class="left-panel panel">
+
+      <div class="panel-title base-title">
+        <h2>Основа</h2>
+      </div>
+
+
+      <div
+        class="base-preview"
+        id="basePreview"
+      >
+
+        <img
+          src="assets/плашка1.png"
+          alt="Плашка 1"
+        >
+
+      </div>
+
+
+      <label class="upload-label">
+
+        Загрузить свой окрас
+
+        <input
+          id="baseInput"
+          type="file"
+          accept="image/png"
+        >
+
+      </label>
+
+
+      <p class="hint">
+
+        Можно загрузить версию
+        плашки со своим окрасом вместо стандартной.
+        
+<br>
+        <br>Размер изображения должен быть
+        <b>621×381 px</b>, т.е. только тот
+        файл, что вам передали Маляры.
+<br>
+
+        <br>В итоговом варианте весь декор
+        подстраивается под уши, гривы и шерсть.
+
+      </p>
+
+    </aside>
+
+
+
+    <!--  ОБЩАЯ ПЛАШКА -->
+
+    <section class="center-panel">
+
+      <div class="panel-title canvas-title">
+
+        <h2>
+          Общая плашка
+        </h2>
+
+      </div>
+
+
+      <div class="canvas-wrap">
+
+        <div
+          id="canvas"
+          class="canvas"
+        >
+
+          <img
+            id="baseImage"
+            class="layer base-layer"
+            src="assets/плашка1.png"
+            alt="Основа"
+          >
+
+          <div id="layers"></div>
+
+        </div>
+
+      </div>
+
+
+      <div class="info-card">
+
+        <div class="info-title">
+          Названия и стоимость декора:
+        </div>
+
+
+        <div
+          id="selectedNames"
+          class="selected-names"
+        >
+          Ничего не выбрано
+        </div>
+
+
+        <div class="price-row">
+
+          <span>
+            Цена:
+          </span>
+
+          <strong>
+
+            <span id="totalPrice">
+              0
+            </span>
+
+            жемчужин
+
+          </strong>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ДЕКОР -->
+
+    <aside class="right-panel panel">
+
+      <div class="panel-title decor-title">
+
+        <h2>
+          Декор
+        </h2>
+
+      </div>
+
+
+      <div id="categories"></div>
+
+    </aside>
+
+
+  </section>
+
+</main>
+
+
+
+<!-- ШАБЛОН ЭЛЕМЕНТА ДЕКОРА -->
+
+<template id="itemTemplate">
+
+  <button class="decor-item">
+
+    <span class="item-name"></span>
+
+    <span class="item-price"></span>
+
+    <img
+      class="item-thumb"
+      alt=""
+    >
+
+  </button>
+
+</template>
+
+
+
+<script src="decor.js"></script>
+<script src="app.js"></script>
+
+</body>
+
+</html>
