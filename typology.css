@@ -579,7 +579,7 @@
   opacity: 0;
   overflow: hidden;
   transition:
-    grid-template-rows 0.4s ease,
+    grid-template-rows 0.45s ease,
     opacity 0.3s ease;
 }
 
@@ -591,12 +591,8 @@
 .extra-details-inner {
   min-height: 0;
   overflow: hidden;
-  padding: 0 12px;
+  padding: 28px 12px 0;
   text-align: center;
-}
-
-.extra-flag-details.is-open .extra-details-inner {
-  padding-top: 28px;
 }
 
 .extra-details-inner > h3 {
