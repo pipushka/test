@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="ru">
 <head>
@@ -10,11 +11,9 @@
 
 <body>
   <main class="app">
-
     <header class="topbar">
       <div class="brand-area">
         <h1>Типология</h1>
-
         <nav class="site-tabs" aria-label="Навигация">
           <a href="index.html" class="site-tab">Декоратор</a>
           <a href="typology.html" class="site-tab active" aria-current="page">Типология</a>
@@ -30,13 +29,79 @@
           <span>Выбери вариант</span>
         </div>
 
-        <!-- СЕТКА ФЛАЖКОВ -->
+        <!-- ЭТАПЫ ЖИЗНИ -->
+        <section class="extra-flags-section" aria-labelledby="lifeFlagsTitle">
+
+          <div class="extra-section-heading">
+            <span class="details-kicker">/ первый этап</span>
+            <h2 id="lifeFlagsTitle">Этапы жизни</h2>
+            <p>
+              Важные моменты взросления и выбранный жизненный путь.
+            </p>
+          </div>
+
+          <div class="life-flags-layout">
+
+            <div class="life-flag-group">
+              <h3>Детство</h3>
+              <p class="extra-group-caption">Команда, к которой ты принадлежишь</p>
+              <div id="childFlags" class="extra-flags-grid"></div>
+            </div>
+
+            <div class="life-flag-group">
+              <h3>Взросление</h3>
+              <p class="extra-group-caption">Твой выбранный жизненный путь</p>
+              <div id="adultFlags" class="extra-flags-grid"></div>
+            </div>
+
+          </div>
+
+          <section id="lifeFlagDetails" class="extra-flag-details" aria-live="polite">
+            <div class="extra-details-inner">
+              <span class="details-kicker">/ этап жизни</span>
+              <h3 id="lifeDetailsName"></h3>
+              <div class="extra-details-content">
+                <img id="lifeDetailsImage" src="" alt="">
+                <p id="lifeDetailsDescription"></p>
+              </div>
+            </div>
+          </section>
+
+        </section>
+
+        <!-- СФЕРЫ ДЕЯТЕЛЬНОСТИ -->
+        <section class="extra-flags-section sphere-section" aria-labelledby="sphereFlagsTitle">
+
+          <div class="extra-section-heading">
+            <span class="details-kicker">/ второй этап</span>
+            <h2 id="sphereFlagsTitle">Сферы деятельности</h2>
+            <p>
+              Пять направлений племенной жизни, в которых можно добиться успеха.
+            </p>
+          </div>
+
+          <div id="sphereFlags" class="extra-flags-grid sphere-flags-grid"></div>
+
+          <section id="sphereFlagDetails" class="extra-flag-details" aria-live="polite">
+            <div class="extra-details-inner">
+              <span class="details-kicker">/ сфера деятельности</span>
+              <h3 id="sphereDetailsName"></h3>
+              <div class="extra-details-content">
+                <img id="sphereDetailsImage" src="" alt="">
+                <p id="sphereDetailsDescription"></p>
+              </div>
+            </div>
+          </section>
+
+        </section>
+
+        <!-- ОСНОВНАЯ СЕТКА ФЛАЖКОВ ТИПИРОВАНИЯ -->
         <section class="flag-section" aria-labelledby="flags-title">
-          <h3 id="flags-title" class="visually-hidden">Флажки</h3>
+          <h3 id="flags-title" class="visually-hidden">Флажки типирования</h3>
           <div id="flagGrid" class="flag-grid"></div>
         </section>
 
-        <!-- ПОДРОБНАЯ ИНФОРМАЦИЯ -->
+        <!-- ПОДРОБНАЯ ИНФОРМАЦИЯ ОСНОВНЫХ ФЛАЖКОВ -->
         <section id="flagDetails" class="flag-details" aria-live="polite">
           <div class="details-inner">
 
@@ -57,19 +122,18 @@
                 </p>
               </div>
 
-             <div class="details-table-wrap">
-    <h4>Как получить</h4>
-
-    <table class="details-table">
-        <tbody id="detailsTableBody"></tbody>
-    </table>
-</div>
+              <div class="details-table-wrap">
+                <h4>Как получить</h4>
+                <table class="details-table">
+                  <tbody id="detailsTableBody"></tbody>
+                </table>
+              </div>
             </div>
 
           </div>
         </section>
 
-        <!-- ФЛАЖОК ПО СЛОВАМ ИЗ СПИСКОВ -->
+        <!-- КОНСТРУКТОР ПО СЛОВАМ -->
         <section class="word-section">
           <div class="section-divider"></div>
 
@@ -89,9 +153,7 @@
             <h3 id="wordResultName">Флажок 1</h3>
             <div class="word-result-main">
               <img id="wordResultImage" src="assets/флажок1.png" alt="Флажок 1">
-              <p id="wordResultDescription">
-                ПППАААППАВАПВАПВАП
-              </p>
+              <p id="wordResultDescription"></p>
             </div>
           </section>
 
