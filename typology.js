@@ -425,21 +425,18 @@ function renderExtraFlagGroup(containerId, flags, detailsId, type) {
 
       const prefix = type === "life" ? "life" : "sphere";
 
-      const nameElement = document.getElementById(`${prefix}DetailsName`);
-      const imageElement = document.getElementById(`${prefix}DetailsImage`);
-      const descriptionElement = document.getElementById(`${prefix}DetailsDescription`);
+     const nameElement = document.getElementById(`${prefix}DetailsName`);
+const descriptionElement = document.getElementById(`${prefix}DetailsDescription`);
 
-      if (!nameElement || !imageElement || !descriptionElement) {
-        console.warn("Не найдены элементы описания для:", flag.name);
-        return;
-      }
+if (!nameElement || !descriptionElement) {
+  console.warn("Не найдены элементы описания для:", flag.name);
+  return;
+}
 
-      nameElement.textContent = flag.name;
-      imageElement.src = flag.src;
-      imageElement.alt = flag.name;
-      descriptionElement.textContent = flag.description;
+nameElement.textContent = flag.name;
+descriptionElement.textContent = flag.description;
 
-      details.classList.add("is-open");
+details.classList.add("is-open");
     });
   });
 }
