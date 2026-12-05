@@ -32,9 +32,16 @@ const state = {
 
 };
 
+
 const baseImage = document.getElementById("baseImage");
+
 const basePreview = document.getElementById("basePreview");
+
 const layers = document.getElementById("layers");
+
+const skyUnderLayer = document.getElementById("skyUnderLayer");
+
+const skyOverlayLayer = document.getElementById("skyOverlayLayer");
 
 const categories = document.getElementById("categories");
 
@@ -310,12 +317,31 @@ function selectDecor(item) {
 
 }
 
+
 // ============================================================
 // ОТРИСОВКА ПЛАШКИ
 
 function renderCanvas() {
 
   layers.innerHTML = "";
+
+
+  // Дополнительные изображения включаются только для
+  // Небо-1, Небо-2 и Небо-3.
+  // Проверяем название, а не внутренний ID элемента.
+
+  const hasSelectedSky = [...state.selected.values()].some(item =>
+    item.category === "plan" &&
+    /^небо[\s-]*[123]$/i.test(String(item.name || "").trim())
+  );
+
+
+  skyUnderLayer.style.display =
+    hasSelectedSky ? "block" : "none";
+
+
+  skyOverlayLayer.style.display =
+    hasSelectedSky ? "block" : "none";
 
 
   const ordered =
@@ -327,6 +353,7 @@ function renderCanvas() {
 
 
   // Порядок слоёв
+
   const z = {
 
     plan: 20,
@@ -481,6 +508,8 @@ function renderInfo() {
     );
 
 }
+
+
 // ============================================================
 // УСТАНОВКА ОСНОВЫ
 
@@ -508,6 +537,7 @@ function setBase(src, label = "Плашка 1") {
 
 }
 
+
 // ============================================================
 // ЗАГРУЗКА СОБСТВЕННОЙ ОСНОВЫ
 
@@ -524,6 +554,7 @@ document
       if (!file) {
         return;
       }
+
 
       if (
         file.type !==
@@ -607,11 +638,14 @@ document
       state.selected.clear();
 
       renderCategories();
+
       renderCanvas();
+
       renderInfo();
 
     }
   );
+
 
 // ============================================================
 // ПЕРВОНАЧАЛЬНОЕ СОСТОЯНИЕ
@@ -620,6 +654,7 @@ setBase(
   "assets/плашка1.png",
   "Плашка 1"
 );
+
 
 // ============================================================
 // ПЛАВНОЕ ПОЯВЛЕНИЕ ИНТЕРФЕЙСА
@@ -638,9 +673,13 @@ window.addEventListener("load", () => {
 
 });
 
+
 renderCategories();
+
 renderCanvas();
+
 renderInfo();
+
 
 // ============================================================
 // ПЛАВНОЕ ПОЯВЛЕНИЕ
