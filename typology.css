@@ -135,7 +135,7 @@
   position: relative;
   display: block;
   width: 100%;
-  height: 200px;
+  height: 220px;
   object-fit: contain;
   transform: translate3d(0, 0, 0) scale(1);
   transform-origin: 50% 50%;
@@ -522,7 +522,7 @@
   position: relative;
   display: block;
   width: 100%;
-  height: 200px;
+  height: 220px;
   object-fit: contain;
   transform: translate3d(0, 0, 0) scale(1);
   transform-origin: 50% 50%;
@@ -685,7 +685,7 @@
   .flag-button img {
     width: 100%;
     max-width: 100%;
-    height: 100px;
+    height: 110px;
     object-fit: contain;
   }
 
@@ -822,7 +822,7 @@
   }
 
   .extra-flag-button img {
-    height: 85px;
+    height: 94px;
   }
 
   .extra-flag-name {
@@ -867,7 +867,7 @@
   }
 
   .extra-flag-button img {
-    height: 72px;
+    height: 79px;
   }
 
   .extra-flag-name {
