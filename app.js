@@ -378,27 +378,40 @@ function renderCanvas() {
   layers.innerHTML = "";
 
 
+  // ==========================================================
+  // ВЫБОР НЕБА И ЕГО ИНДИВИДУАЛЬНЫЕ ИЗОБРАЖЕНИЯ
 
- if (selectedSky) {
+  const selectedSky = [...state.selected.values()].find(item =>
+    item.category === "plan" &&
+    /^небо[\s-]*[123]$/i.test(String(item.name || "").trim())
+  );
 
-  skyUnderLayer.src =
-    `assets/${skyName} вниз.png`;
 
-  skyOverlayLayer.src =
-    `assets/${skyName} поверх.png`;
+  if (selectedSky) {
 
-  skyUnderLayer.style.display = "block";
+    const skyName = String(selectedSky.name).trim();
 
-  skyOverlayLayer.style.display = "block";
+    skyUnderLayer.src =
+      `assets/${skyName} вниз.png`;
 
-} else {
+    skyOverlayLayer.src =
+      `assets/${skyName} поверх.png`;
 
-  skyUnderLayer.style.display = "none";
+    skyUnderLayer.style.display = "block";
 
-  skyOverlayLayer.style.display = "none";
+    skyOverlayLayer.style.display = "block";
 
-}
+  } else {
 
+    skyUnderLayer.style.display = "none";
+
+    skyOverlayLayer.style.display = "none";
+
+  }
+
+
+  // ==========================================================
+  // ОБЫЧНЫЙ ДЕКОР
 
   const ordered =
     [...state.selected.values()]
@@ -427,9 +440,6 @@ function renderCanvas() {
   );
 
 
-  // ----------------------------------------------------------
-  // ОБЫЧНЫЙ ДЕКОР
-
   ordered.forEach(item => {
 
     const img =
@@ -457,8 +467,8 @@ function renderCanvas() {
   });
 
 
-  // ----------------------------------------------------------
-  // СЕТ
+  // ==========================================================
+  // СЕТЫ
 
   const set =
     [...state.selected.values()]
@@ -495,8 +505,6 @@ function renderCanvas() {
   }
 
 }
-
-
 // ============================================================
 // ИНФОРМАЦИЯ О ВЫБРАННОМ ДЕКОРЕ
 
