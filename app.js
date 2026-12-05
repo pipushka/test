@@ -90,9 +90,34 @@ function isLayerCategory(category) {
 
 
 // ============================================================
-// ОТРИСОВКА КАТЕГОРИЙ
+// ОТРИСОВКА КАТЕГОРИЙ С СОХРАНЕНИЕМ ПРОКРУТКИ
 
 function renderCategories() {
+
+  const pageScroll = window.scrollY;
+  const rightPanel = categories.closest(".right-panel");
+
+  const panelScroll = rightPanel
+    ? rightPanel.scrollTop
+    : 0;
+
+  const categoryScroll = {};
+
+  categories.querySelectorAll(".category").forEach(section => {
+
+    const body = section.querySelector(".category-body");
+
+    if (body) {
+      const category = section.dataset.category;
+
+      categoryScroll[category] = body.scrollTop;
+    }
+
+  });
+
+
+  // ----------------------------------------------------------
+  // ПЕРЕРИСОВКА
 
   categories.innerHTML = "";
 
@@ -108,6 +133,8 @@ function renderCategories() {
           ? " open"
           : ""
       );
+
+    section.dataset.category = category;
 
 
     // --------------------------------------------------------
@@ -129,13 +156,9 @@ function renderCategories() {
       () => {
 
         if (state.open.has(category)) {
-
           state.open.delete(category);
-
         } else {
-
           state.open.add(category);
-
         }
 
         renderCategories();
@@ -196,9 +219,7 @@ function renderCategories() {
 
 
         if (state.selected.has(item.id)) {
-
           button.classList.add("selected");
-
         }
 
 
@@ -220,6 +241,37 @@ function renderCategories() {
     categories.appendChild(section);
 
   }
+
+
+  // ----------------------------------------------------------
+  // ВОССТАНАВЛИВАЕМ ПРОКРУТКУ ПОСЛЕ ПЕРЕРИСОВКИ
+
+  requestAnimationFrame(() => {
+
+    if (rightPanel) {
+      rightPanel.scrollTop = panelScroll;
+    }
+
+    categories.querySelectorAll(".category").forEach(section => {
+
+      const body = section.querySelector(".category-body");
+
+      if (!body) return;
+
+      const category = section.dataset.category;
+
+      if (category in categoryScroll) {
+        body.scrollTop = categoryScroll[category];
+      }
+
+    });
+
+    window.scrollTo({
+      top: pageScroll,
+      behavior: "instant"
+    });
+
+  });
 
 }
 
