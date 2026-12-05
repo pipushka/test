@@ -16,7 +16,7 @@ const DECOR_DATA = [
         name: "Кукушонок в гнезде",
         price: 20,
         category: "far",
-        src: "assets/кукушонок.png"
+        src: "assets/ДД1.png"
     },
 
   {
@@ -24,7 +24,7 @@ const DECOR_DATA = [
         name: "Ящерица",
         price: 20,
         category: "far",
-        src: "assets/ящерица.png"
+        src: "assets/ДД2.png"
     },
 
       {
@@ -32,7 +32,7 @@ const DECOR_DATA = [
         name: "Филин",
         price: 20,
         category: "far",
-        src: "assets/бабочки1.png"
+        src: "assets/ДД3.png"
     },
     
   {
@@ -40,7 +40,7 @@ const DECOR_DATA = [
         name: "Змея-1, рыжая",
         price: 20,
         category: "far",
-        src: "assets/бабочки2.png"
+        src: "assets/ДД6.png"
     },
 
        {
@@ -48,7 +48,7 @@ const DECOR_DATA = [
         name: "Змея-1, зелёная",
         price: 20,
         category: "far",
-        src: "assets/бабочки2.png"
+        src: "assets/ДД7.png"
     },
 
         {
@@ -56,15 +56,15 @@ const DECOR_DATA = [
         name: "Змея-1, синяя",
         price: 20,
         category: "far",
-        src: "assets/бабочки2.png"
+        src: "assets/ДД8.png"
     },
     
         {
         id: "far-7",
-        name: "Змея-1, рыжая",
+        name: "Змея-1, чёрная",
         price: 20,
         category: "far",
-        src: "assets/бабочки2.png"
+        src: "assets/ДД9.png"
     },
 
       {
@@ -72,7 +72,7 @@ const DECOR_DATA = [
         name: "Змея-1, белая",
         price: 20,
         category: "far",
-        src: "assets/бабочки2.png"
+        src: "assets/ДД10.png"
     },
 
       {
@@ -80,7 +80,7 @@ const DECOR_DATA = [
         name: "Змея-2, белая",
         price: 20,
         category: "far",
-        src: "assets/бабочки2.png"
+        src: "assets/ДД11.png"
     },
 
      {
@@ -88,7 +88,7 @@ const DECOR_DATA = [
         name: "Змея-2, чёрная",
         price: 20,
         category: "far",
-        src: "assets/бабочки2.png"
+        src: "assets/ДД12.png"
     },
 
      {
@@ -96,7 +96,7 @@ const DECOR_DATA = [
         name: "Змея-2, уж",
         price: 20,
         category: "far",
-        src: "assets/бабочки2.png"
+        src: "assets/ДД13.png"
     },
 
      {
@@ -104,7 +104,7 @@ const DECOR_DATA = [
         name: "Змея-2, цветная",
         price: 20,
         category: "far",
-        src: "assets/бабочки2.png"
+        src: "assets/ДД14.png"
     },
 
     {
@@ -112,7 +112,7 @@ const DECOR_DATA = [
         name: "Необычные грибочки-1",
         price: 20,
         category: "far",
-        src: "assets/ящерица.png"
+        src: "assets/ДД15.png"
     },
 
      {
@@ -120,7 +120,7 @@ const DECOR_DATA = [
         name: "Необычные грибочки-2",
         price: 20,
         category: "far",
-        src: "assets/ящерица.png"
+        src: "assets/ДД16.png"
     },
 
     {
@@ -128,7 +128,7 @@ const DECOR_DATA = [
         name: "Необычные грибочки-3",
         price: 20,
         category: "far",
-        src: "assets/ящерица.png"
+        src: "assets/ДД17.png"
     },
 
      {
@@ -136,7 +136,7 @@ const DECOR_DATA = [
         name: "Грибы",
         price: 20,
         category: "far",
-        src: "assets/ящерица.png"
+        src: "assets/ДД18.png"
     },
 
       {
@@ -144,7 +144,7 @@ const DECOR_DATA = [
         name: "Паутина",
         price: 20,
         category: "far",
-        src: "assets/ящерица.png"
+        src: "assets/ДД19.png"
     },
 
     {
@@ -152,7 +152,7 @@ const DECOR_DATA = [
         name: "Богомол",
         price: 20,
         category: "far",
-        src: "assets/ящерица.png"
+        src: "assets/ДД24.png"
     },
 
     {
@@ -160,7 +160,7 @@ const DECOR_DATA = [
         name: "Бабочки-1",
         price: 20,
         category: "far",
-        src: "assets/ящерица.png"
+        src: "assets/ДД4.png"
     },
 
       {
@@ -168,7 +168,7 @@ const DECOR_DATA = [
         name: "Бабочки-2",
         price: 20,
         category: "far",
-        src: "assets/ящерица.png"
+        src: "assets/ДД5.png"
     },
     
   {
@@ -176,7 +176,7 @@ const DECOR_DATA = [
         name: "Ворон чёрный",
         price: 30,
         category: "far",
-        src: "assets/ящерица.png"
+        src: "assets/ДД20.png"
     },
 
     {
@@ -184,7 +184,7 @@ const DECOR_DATA = [
         name: "Ворон белый",
         price: 30,
         category: "far",
-        src: "assets/ящерица.png"
+        src: "assets/ДД21.png"
     },
 
      {
@@ -192,7 +192,7 @@ const DECOR_DATA = [
         name: "Крыски",
         price: 30,
         category: "far",
-        src: "assets/ящерица.png"
+        src: "assets/ДД22.png"
     },
 
      {
@@ -200,7 +200,7 @@ const DECOR_DATA = [
         name: "Змея альбинос",
         price: 30,
         category: "far",
-        src: "assets/ящерица.png"
+        src: "assets/ДД23.png"
     },
     // ========================================================
     // БЛИЖНЯЯ ВЕТКА
