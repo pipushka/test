@@ -515,7 +515,7 @@ const DECOR_DATA = [
         name: "Небо-1",
         price: 30,
         category: "plan",
-        src: "assets/плашка3.png"
+        src: "assets/а.png"
     },
 
      {
@@ -523,7 +523,7 @@ const DECOR_DATA = [
         name: "Небо-2",
         price: 30,
         category: "plan",
-        src: "assets/плашка3.png"
+        src: "assets/а.png"
     },
 
      {
@@ -531,7 +531,7 @@ const DECOR_DATA = [
         name: "Небо-3",
         price: 30,
         category: "plan",
-        src: "assets/плашка3.png"
+        src: "assets/а.png"
     },
     // ========================================================
     // СЕТЫ
