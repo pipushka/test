@@ -378,22 +378,26 @@ function renderCanvas() {
   layers.innerHTML = "";
 
 
-  // Дополнительные изображения включаются только для
-  // Небо-1, Небо-2 и Небо-3.
-  // Проверяем название, а не внутренний ID элемента.
 
-  const hasSelectedSky = [...state.selected.values()].some(item =>
-    item.category === "plan" &&
-    /^небо[\s-]*[123]$/i.test(String(item.name || "").trim())
-  );
+ if (selectedSky) {
 
+  skyUnderLayer.src =
+    `assets/${skyName} вниз.png`;
 
-  skyUnderLayer.style.display =
-    hasSelectedSky ? "block" : "none";
+  skyOverlayLayer.src =
+    `assets/${skyName} поверх.png`;
 
+  skyUnderLayer.style.display = "block";
 
-  skyOverlayLayer.style.display =
-    hasSelectedSky ? "block" : "none";
+  skyOverlayLayer.style.display = "block";
+
+} else {
+
+  skyUnderLayer.style.display = "none";
+
+  skyOverlayLayer.style.display = "none";
+
+}
 
 
   const ordered =
