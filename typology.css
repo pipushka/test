@@ -887,18 +887,3 @@
   }
 }
 
-/* ============================================================
-моя лень победила
-   ============================================================ */
-.flag-button::after,
-.extra-flag-button::after {
-    background: var(--accent-bright) !important;
-    filter: blur(40px) !important;
-}
-
-.flag-button:hover::after,
-.flag-button.selected::after,
-.extra-flag-button:hover::after,
-.extra-flag-button.selected::after {
-    opacity: 0.8 !important;
-}
