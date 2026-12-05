@@ -211,7 +211,7 @@ const DECOR_DATA = [
         name: "Царапины",
         price: 20,
         category: "near",
-        src: "assets/плашка4.png"
+        src: "assets/БД9.png"
     },
 
      {
@@ -219,7 +219,7 @@ const DECOR_DATA = [
         name: "Мох",
         price: 20,
         category: "near",
-        src: "assets/плашка4.png"
+        src: "assets/БД8.png"
     },
 
      {
@@ -227,7 +227,7 @@ const DECOR_DATA = [
         name: "Лозы",
         price: 20,
         category: "near",
-        src: "assets/плашка4.png"
+        src: "assets/БД5.png"
     },
 
      {
@@ -235,7 +235,7 @@ const DECOR_DATA = [
         name: "Лозы с цветами",
         price: 20,
         category: "near",
-        src: "assets/плашка4.png"
+        src: "assets/БД6.png"
     },
 
       {
@@ -243,7 +243,7 @@ const DECOR_DATA = [
         name: "Лозы с розами",
         price: 30,
         category: "near",
-        src: "assets/плашка4.png"
+        src: "assets/БД7.png"
     },
 
       {
@@ -251,7 +251,7 @@ const DECOR_DATA = [
         name: "Необычные грибочки-1",
         price: 20,
         category: "near",
-        src: "assets/плашка4.png"
+        src: "assets/БД2.png"
     },
 
      {
@@ -259,7 +259,7 @@ const DECOR_DATA = [
         name: "Необычные грибочки-2",
         price: 20,
         category: "near",
-        src: "assets/плашка4.png"
+        src: "assets/БД3.png"
     },
 
      {
@@ -267,7 +267,7 @@ const DECOR_DATA = [
         name: "Необычные грибочки-3",
         price: 20,
         category: "near",
-        src: "assets/плашка4.png"
+        src: "assets/БД4.png"
     },
 
     {
@@ -275,7 +275,7 @@ const DECOR_DATA = [
         name: "Грибы",
         price: 20,
         category: "near",
-        src: "assets/плашка4.png"
+        src: "assets/БД1.png"
     },
 
     // ========================================================
@@ -287,7 +287,7 @@ const DECOR_DATA = [
         name: "Венок-1",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД1.png"
     },
 
    {
@@ -295,7 +295,7 @@ const DECOR_DATA = [
         name: "Венок-2",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД2.png"
     },
 
      {
@@ -303,7 +303,7 @@ const DECOR_DATA = [
         name: "Венок-3",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД3.png"
     },
 
          {
@@ -311,7 +311,7 @@ const DECOR_DATA = [
         name: "Заколка-1",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД4.png"
     },
 
        {
@@ -319,7 +319,7 @@ const DECOR_DATA = [
         name: "Заколка-2",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД5.png"
     },
 
        {
@@ -327,7 +327,7 @@ const DECOR_DATA = [
         name: "Заколка-3",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД6.png"
     },
 
      {
@@ -335,7 +335,7 @@ const DECOR_DATA = [
         name: "Заколка-4",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД7.png"
     },
 
     {
@@ -343,200 +343,137 @@ const DECOR_DATA = [
         name: "Заколка-5",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
-    },
-
-     {
-        id: "cat-9",
-        name: "Заколка-6",
-        price: 20,
-        category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД8.png"
     },
 
       {
-        id: "cat-10",
+        id: "cat-9",
         name: "Роза красная",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД9.png"
     },
 
        {
-        id: "cat-11",
+        id: "cat-10",
         name: "Роза синяя",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД10.png"
     },
 
          {
-        id: "cat-12",
+        id: "cat-11",
         name: "Роза розовая",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД11.png"
     },
 
        {
-        id: "cat-13",
+        id: "cat-12",
         name: "Роза орнаежвая",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
-    },
-
-        {
-        id: "cat-14",
-        name: "Ветка ивы",
-        price: 20,
-        category: "cat",
-        src: "assets/венок2.png"
-    },
-
-       {
-        id: "cat-15",
-        name: "Ветка вишни",
-        price: 20,
-        category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД12.png"
     },
 
       {
-        id: "cat-16",
-        name: "Бабочки",
+        id: "cat-13",
+        name: "Водоросли",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД13.png"
     },
 
      {
-        id: "cat-17",
-        name: "Бабочка на морде",
+        id: "cat-14",
+        name: "Белочка-1",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД19.png"
+    },
+
+      {
+        id: "cat-15",
+        name: "Белочка-2",
+        price: 20,
+        category: "cat",
+        src: "assets/ВД20.png"
+    },
+
+       {
+        id: "cat-16",
+        name: "Воробушек",
+        price: 20,
+        category: "cat",
+        src: "assets/ВД24.png"
+    },
+
+      {
+        id: "cat-17",
+        name: "Череп-1",
+        price: 20,
+        category: "cat",
+        src: "assets/ВД22.png"
     },
 
       {
         id: "cat-18",
-        name: "Водоросли",
+        name: "Череп-2",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД23.png"
     },
 
      {
         id: "cat-19",
-        name: "Белочка-1",
-        price: 20,
-        category: "cat",
-        src: "assets/венок2.png"
-    },
-
-      {
-        id: "cat-20",
-        name: "Белочка-2",
-        price: 20,
-        category: "cat",
-        src: "assets/венок2.png"
-    },
-
-       {
-        id: "cat-21",
-        name: "Воробушек",
-        price: 20,
-        category: "cat",
-        src: "assets/венок2.png"
-    },
-
-      {
-        id: "cat-22",
-        name: "Череп-1",
-        price: 20,
-        category: "cat",
-        src: "assets/венок2.png"
-    },
-
-      {
-        id: "cat-23",
-        name: "Череп-2",
-        price: 20,
-        category: "cat",
-        src: "assets/венок2.png"
-    },
-
-     {
-        id: "cat-24",
-        name: "Череп-3",
-        price: 20,
-        category: "cat",
-        src: "assets/венок2.png"
-    },
-
-     {
-        id: "cat-25",
         name: "Шуба зверя",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД21.png"
     },
 
      {
-        id: "cat-26",
+        id: "cat-20",
         name: "Ракушки-1",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД14.png"
     },
 
     {
-        id: "cat-27",
+        id: "cat-21",
         name: "Ракушки-2",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД15.png"
     },
 
     {
-        id: "cat-28",
+        id: "cat-22",
         name: "Коралл",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
-    },
-
-      {
-        id: "cat-29",
-        name: "Морские водоросли",
-        price: 20,
-        category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД16.png"
     },
 
      {
-        id: "cat-30",
+        id: "cat-23",
         name: "Ожерелье из клыков",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД17.png"
     },
 
       {
-        id: "cat-31",
+        id: "cat-24",
         name: "Переплетение перьев",
         price: 20,
         category: "cat",
-        src: "assets/венок2.png"
+        src: "assets/ВД18.png"
     },
 
-      {
-        id: "cat-32",
-        name: "Патриот слушает",
-        price: 20,
-        category: "cat",
-        src: "assets/венок2.png"
-    },
     // ========================================================
     // ОБЩИЙ ПЛАН
     // ========================================================
@@ -546,15 +483,7 @@ const DECOR_DATA = [
         name: "Цветы-1",
         price: 20,
         category: "plan",
-        src: "assets/плашка3.png"
-    },
-
-   {
-        id: "plan-2",
-        name: "Цветы-2",
-        price: 20,
-        category: "plan",
-        src: "assets/плашка3.png"
+        src: "assets/ОД1.png"
     },
 
      {
@@ -562,7 +491,7 @@ const DECOR_DATA = [
         name: "Светлячки",
         price: 20,
         category: "plan",
-        src: "assets/плашка3.png"
+        src: "assets/ОД2.png"
     },
 
      {
@@ -570,7 +499,7 @@ const DECOR_DATA = [
         name: "Дождь",
         price: 20,
         category: "plan",
-        src: "assets/плашка3.png"
+        src: "assets/ОД3.png"
     },
 
         {
@@ -578,7 +507,7 @@ const DECOR_DATA = [
         name: "Туман",
         price: 20,
         category: "plan",
-        src: "assets/плашка3.png"
+        src: "assets/ОД4.png"
     },
 
       {
@@ -613,7 +542,7 @@ const DECOR_DATA = [
         name: "Жабье царство",
         price: 40,
         category: "set",
-        src: "assets/плашка3.png"
+        src: "assets/СД1.png"
     }
 
 ];
