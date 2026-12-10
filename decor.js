@@ -510,11 +510,14 @@ const DECOR_DATA = [
         src: "assets/ОД4.png"
     },
 
+ // ========================================================
+  // НЕБО
+ // ========================================================
       {
         id: "plan-6",
         name: "Небо-1",
         price: 30,
-        category: "plan",
+        category: "sky",
         src: "assets/а.png"
     },
 
@@ -522,7 +525,7 @@ const DECOR_DATA = [
         id: "plan-7",
         name: "Небо-2",
         price: 30,
-        category: "plan",
+        category: "sky",
         src: "assets/а.png"
     },
 
@@ -530,7 +533,7 @@ const DECOR_DATA = [
         id: "plan-8",
         name: "Небо-3",
         price: 30,
-        category: "plan",
+        category: "sky",
         src: "assets/а.png"
     },
     // ========================================================
