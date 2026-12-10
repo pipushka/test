@@ -327,7 +327,7 @@ function renderCanvas() {
   const selectedSky = [...state.selected.values()].find(item => {
 
     return (
-      item.category === "plan" &&
+     item.category === "sky" &&
       /^небо\s*-\s*[123]$/i.test(
         String(item.name || "").trim()
       )
@@ -363,10 +363,12 @@ function renderCanvas() {
   // ==========================================================
   // ОБЫЧНЫЙ ДЕКОР
 
-  const ordered = [...state.selected.values()]
-    .filter(item => isLayerCategory(item.category));
-
-
+const ordered = [...state.selected.values()]
+  .filter(item =>
+    isLayerCategory(item.category) &&
+    item.category !== "sky"
+  );
+  
   // Порядок слоёв
 
   const z = {
